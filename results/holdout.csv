@@ -1,0 +1,10 @@
+,value
+correct,118
+n_test,119
+accuracy,0.9915966387
+wilson_low,0.9539321146
+wilson_high,0.998515057
+macro_f1,0.989961033
+balanced_accuracy,0.9935897436
+majority_accuracy,0.4369747899
+permutation_p,0.0001

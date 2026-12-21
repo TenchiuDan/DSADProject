@@ -1,0 +1,3 @@
+record,species,island,bill_length_mm,bill_depth_mm,flipper_length_mm,body_mass_g,sex,year
+4,Adelie,Torgersen,,,,,,2007
+272,Gentoo,Biscoe,,,,,,2009
